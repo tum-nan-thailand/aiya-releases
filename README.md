@@ -1,9 +1,22 @@
-# AIYA — Game Translation & Learning (Official Releases)
+# AIYA: Game Translation & Learning (Official Releases)
 
-ช่องทางดาวน์โหลดตัวติดตั้งและอัปเดตอย่างเป็นทางการของ **AIYA** สำหรับ Windows (64-bit)
+Official installer and update channel for AIYA, a free overlay translator for Windows (64-bit). Press a hotkey and the translation appears over whatever is on your screen, such as a game. Words you save while playing go into a built-in vocabulary quiz.
 
-## ดาวน์โหลดเวอร์ชันล่าสุด (v1.2.1)
+## Download
 
-- **[ดาวน์โหลดตัวติดตั้ง AIYA Setup 1.2.1.exe (แนะนำ)](https://github.com/tum-nan-thailand/aiya-releases/releases/download/v1.2.1/AIYA.Setup.1.2.1.exe)**
-- **[ดาวน์โหลดแบบพกพา AIYA-1.2.1-portable-x64.exe](https://github.com/tum-nan-thailand/aiya-releases/releases/download/v1.2.1/AIYA-1.2.1-portable-x64.exe)**
-- **[หน้า Releases ทั้งหมด](https://github.com/tum-nan-thailand/aiya-releases/releases/latest)**
+**[Latest release](https://github.com/tum-nan-thailand/aiya-releases/releases/latest)**
+
+- `AIYA.Setup.x.y.z.exe`: installer (recommended)
+- `AIYA-x.y.z-portable-x64.exe`: portable, no install
+
+SHA-256 checksums are listed on each release page.
+
+## First run
+
+The build is unsigned, so Windows SmartScreen may warn on first run. Click "More info", then "Run anyway".
+
+## Translation engines
+
+Works with Google Translate for free. You can also bring your own API key for Gemini, ChatGPT or Claude.
+
+This repository holds release downloads only (no source code).
