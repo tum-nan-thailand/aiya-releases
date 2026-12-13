@@ -1,10 +1,10 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "downloadUrl": "https://github.com/tum-nan-thailand/aiya-releases/releases/latest",
-  "installerUrl": "https://github.com/tum-nan-thailand/aiya-releases/releases/download/v1.4.0/AIYA.Setup.1.4.0.exe",
-  "portableUrl": "https://github.com/tum-nan-thailand/aiya-releases/releases/download/v1.4.0/AIYA-1.4.0-portable-x64.exe",
-  "sha256": "a8cdc9c0a3d1f38278683e8ad614527453b25fbd678e215a93188111419be5f3",
-  "portableSha256": "e1237d5bf1621f77cb01f3436787090edfb7a698f952e743d036a215f573ef6e",
+  "installerUrl": "https://github.com/tum-nan-thailand/aiya-releases/releases/download/v1.5.0/AIYA.Setup.1.5.0.exe",
+  "portableUrl": "https://github.com/tum-nan-thailand/aiya-releases/releases/download/v1.5.0/AIYA-1.5.0-portable-x64.exe",
+  "sha256": "4f2c004638fceeafa824493cb94000865b52f809387ded596241844df8b4373e",
+  "portableSha256": "1fbbb68eae0997b0cabfcbfdada09d9577dd324d0f04c000cbbfc2e968697202",
   "mirrors": [],
-  "notes": "AIYA 1.4.0"
+  "notes": "AIYA 1.5.0"
 }
