@@ -1,10 +1,10 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "downloadUrl": "https://github.com/tum-nan-thailand/aiya-releases/releases/latest",
-  "installerUrl": "https://github.com/tum-nan-thailand/aiya-releases/releases/download/v1.5.0/AIYA.Setup.1.5.0.exe",
-  "portableUrl": "https://github.com/tum-nan-thailand/aiya-releases/releases/download/v1.5.0/AIYA-1.5.0-portable-x64.exe",
-  "sha256": "4f2c004638fceeafa824493cb94000865b52f809387ded596241844df8b4373e",
-  "portableSha256": "1fbbb68eae0997b0cabfcbfdada09d9577dd324d0f04c000cbbfc2e968697202",
+  "installerUrl": "https://github.com/tum-nan-thailand/aiya-releases/releases/download/v1.6.0/AIYA.Setup.1.6.0.exe",
+  "portableUrl": "https://github.com/tum-nan-thailand/aiya-releases/releases/download/v1.6.0/AIYA-1.6.0-portable-x64.exe",
+  "sha256": "6c694068967cbfbbe8572b6e6d51770887cb268e10947f206ad2fce539a4b20d",
+  "portableSha256": "f7cd9478a984f99422a43ea28881152542fae871b1275735760ae71cc6a8f7d5",
   "mirrors": [],
-  "notes": "AIYA 1.5.0"
+  "notes": "AIYA 1.6.0 - Live Screen V2"
 }
