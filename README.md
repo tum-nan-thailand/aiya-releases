@@ -17,6 +17,6 @@ The build is unsigned, so Windows SmartScreen may warn on first run. Click "More
 
 ## Translation engines
 
-Works with Google Translate for free. You can also bring your own API key for Gemini, ChatGPT or Claude.
+Runs offline for free with Ollama, or bring your own API key for Google Cloud Translation, Gemini, ChatGPT or Claude. Google translations are powered by [Google Cloud Translation](https://cloud.google.com/translate).
 
 This repository holds release downloads only (no source code).
